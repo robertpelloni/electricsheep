@@ -45,3 +45,6 @@
 - Monitor the macOS Github Actions CI to resolve any latent platform-specific quirks.
 - Test Windows wrapper builds.
 - Refactor legacy GL API calls (fixed pipeline logic) to Core OpenGL.
+
+## Correction Note — 2026-12-08 (pushed 2026-12-11)
+The v1.1.0-era statements in this handoff and in `TODO.md` / `ROADMAP.md` presenting Phase 3 network modernization as completed are superseded: the Boost.Asio refactor of `SheepDownloader.cpp` and `SheepGenerator.cpp` was claimed but never implemented — both files contain no Asio and no `curl_multi` usage and still block on `boost::thread::sleep`. TODO #11 is reopened, ROADMAP Phase 3 is re-marked OPEN, and the duplicated Phase 4 sections are merged into a single NOT STARTED phase. The dashboard, system tray, and ImGui claims in this document stand — those were code-verified. This note is appended as a correction; the earlier text above is left as written, not rewritten.

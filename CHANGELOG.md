@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Documentation correction] - 2026-12-08 (pushed 2026-12-11)
+### Corrected
+- TODO #11 (Async Networking / Boost.Asio) was incorrectly marked completed. The refactor of `SheepDownloader.cpp` and `SheepGenerator.cpp` was never implemented — neither file uses Asio or `curl_multi`, and both still block on `boost::thread::sleep`. The item is reopened, ROADMAP Phase 3 is re-marked OPEN, and the duplicated Phase 4 sections are merged into a single NOT STARTED phase. No history rewritten; this entry supersedes the earlier completion claims.
+
 ## [2.7b33-fork-v1.1.0] - 2024-11-04
 ### Added
 - **System Tray Integration**: Added `ESTrayIcon` (`wxTaskBarIcon`) to the Electric Sheep management application with quick-access context actions: Open Control Dashboard, Launch Screensaver, Stop/Terminate Sheep Processes, and Exit.

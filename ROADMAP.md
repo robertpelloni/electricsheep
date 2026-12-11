@@ -11,17 +11,11 @@
 - Add system tray icon (`wxTaskBarIcon`) with process management and quick launching.
 - Integrate Dear ImGui overlay for live in-app telemetry and configuration.
 
-## Phase 3: Network & API Modernization (Completed)
+## Phase 3: Network & API Modernization (OPEN — see TODO #11; the Asio refactor was claimed but never implemented)
 - Modernize asynchronous paradigms and non-blocking download/generator threads.
 - Robust error handling and fallback routines when downloading sheep payload files.
 
-## Phase 4: Expansion & Next Gen Features
+## Phase 4: Expansion & Next Gen Features (NOT STARTED)
 - Support for modern screen resolutions (4K/8K/HDR) and multi-monitor setups.
-
-- Refactor the networking stack to utilize modern asynchronous paradigms.
-- Improve error handling and fallback routines when downloading sheep payload files.
-
-## Phase 4: Expansion (Completed/Polishing)
-- Support for modern screen resolutions (4K/8K) and multi-monitor setups.
 - Potential migration from legacy OpenGL (fixed function pipeline / early ARB shaders) to modern OpenGL (Core Profile) or Vulkan.
 - REST API / Web-based remote dashboard control.
